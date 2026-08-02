@@ -1,0 +1,35 @@
+{
+  "entities": [
+    {
+      "name": "BNP Paribas 5Y Bond",
+      "type": "Instrument",
+      "isin": "FR0014001X45",
+      "maturity": "2029",
+      "coupon_pct": 3.75
+    },
+    {
+      "name": "BNP Paribas",
+      "type": "Issuer",
+      "country": "FR",
+      "rating_sp": "A+",
+      "lei": "R0MUWSFPU8MPRO8K5P83"
+    },
+    {
+      "name": "Euronext Paris",
+      "type": "Market",
+      "mic": "XPAR"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "BNP Paribas 5Y Bond",
+      "target": "BNP Paribas",
+      "type": "ISSUED_BY"
+    },
+    {
+      "source": "BNP Paribas 5Y Bond",
+      "target": "Euronext Paris",
+      "type": "TRADED_ON"
+    }
+  ]
+}

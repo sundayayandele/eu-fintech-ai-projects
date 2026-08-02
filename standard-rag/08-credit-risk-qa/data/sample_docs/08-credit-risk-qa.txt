@@ -1,0 +1,5 @@
+Credit Risk QA System
+Regulation: CRR III / Basel IV / IFRS 9
+
+Please add actual regulatory documents to this folder.
+Supported formats: .txt .pdf .md

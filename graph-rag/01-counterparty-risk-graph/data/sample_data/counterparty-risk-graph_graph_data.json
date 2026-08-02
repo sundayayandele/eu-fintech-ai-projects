@@ -1,0 +1,46 @@
+{
+  "entities": [
+    {
+      "name": "OurBank SA",
+      "type": "Bank",
+      "country": "DE",
+      "tier1_capital_eur_bn": 8.5
+    },
+    {
+      "name": "BNP Alpha",
+      "type": "Bank",
+      "country": "FR",
+      "rating": "A+",
+      "total_assets_eur_bn": 680
+    },
+    {
+      "name": "ItalBank SpA",
+      "type": "Bank",
+      "country": "IT",
+      "rating": "BBB",
+      "high_risk": true
+    }
+  ],
+  "relationships": [
+    {
+      "source": "OurBank SA",
+      "target": "BNP Alpha",
+      "type": "HAS_EXPOSURE",
+      "amount_eur_mn": 450,
+      "product": "Repo"
+    },
+    {
+      "source": "OurBank SA",
+      "target": "ItalBank SpA",
+      "type": "HAS_EXPOSURE",
+      "amount_eur_mn": 195,
+      "large_exposure_flag": true
+    },
+    {
+      "source": "BNP Alpha",
+      "target": "ItalBank SpA",
+      "type": "HAS_EXPOSURE",
+      "amount_eur_bn": 1.2
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+Financial Report Analyzer
+Regulation: IFRS / Pillar 3
+
+Please add actual regulatory documents to this folder.
+Supported formats: .txt .pdf .md

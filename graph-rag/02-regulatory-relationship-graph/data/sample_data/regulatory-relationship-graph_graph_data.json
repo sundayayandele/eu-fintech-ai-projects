@@ -1,0 +1,48 @@
+{
+  "entities": [
+    {
+      "name": "DORA",
+      "type": "Regulation",
+      "ref": "EU 2022/2554",
+      "effective": "2025-01-17"
+    },
+    {
+      "name": "EU AI Act",
+      "type": "Regulation",
+      "ref": "EU 2024/1689",
+      "effective": "2025-02-01+"
+    },
+    {
+      "name": "GDPR",
+      "type": "Regulation",
+      "ref": "EU 2016/679",
+      "effective": "2018-05-25"
+    },
+    {
+      "name": "NIS2",
+      "type": "Directive",
+      "ref": "EU 2022/2555",
+      "effective": "2024-10-17"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "DORA",
+      "target": "GDPR",
+      "type": "REFERENCES",
+      "detail": "Art.9 breach reporting aligns GDPR Art.33"
+    },
+    {
+      "source": "DORA",
+      "target": "NIS2",
+      "type": "LEX_SPECIALIS",
+      "detail": "DORA supersedes NIS2 for financial entities"
+    },
+    {
+      "source": "EU AI Act",
+      "target": "DORA",
+      "type": "COMPLEMENTS",
+      "detail": "AI in ICT functions subject to both"
+    }
+  ]
+}

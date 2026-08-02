@@ -1,0 +1,5 @@
+AML Transaction Explainer
+Regulation: AMLD6 / AMLA
+
+Please add actual regulatory documents to this folder.
+Supported formats: .txt .pdf .md

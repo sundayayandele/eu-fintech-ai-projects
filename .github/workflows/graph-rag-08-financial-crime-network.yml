@@ -1,0 +1,57 @@
+name: "Graph RAG 08 - Financial Crime Network"
+on:
+  workflow_dispatch:
+    inputs:
+      query:
+        description: "Graph RAG query"
+        required: false
+        default: "Identify all suspicious transaction patterns and SAR candidates"
+      llm_provider:
+        description: "LLM Provider"
+        required: true
+        default: "openai"
+        type: choice
+        options: [openai, anthropic]
+  schedule:
+    - cron: "0 10 * * 1"  # Weekly Monday 10 AM UTC
+env:
+  PROJECT_DIR: "graph-rag/08-financial-crime-network"
+jobs:
+  run-graph-rag:
+    name: "Financial Crime Network"
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: "shared/requirements-graph-rag.txt"
+      - name: "Install Dependencies"
+        run: pip install -r shared/requirements-graph-rag.txt
+      - name: "Run Graph RAG Query"
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          cd ${{ env.PROJECT_DIR }}
+          mkdir -p graph_output
+          PROVIDER="${{ github.event.inputs.llm_provider || 'openai' }}"
+          QUERY="${{ github.event.inputs.query || 'Identify all suspicious transaction patterns and SAR candidates' }}"
+          echo "Graph RAG Query: $QUERY"
+          python main.py --query "$QUERY" --llm "$PROVIDER"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: "graph-rag-08-results-${{ github.run_number }}"
+          path: |
+            ${{ env.PROJECT_DIR }}/graph_output/
+            ${{ env.PROJECT_DIR }}/*.json
+          retention-days: 30
+      - name: "Job Summary"
+        if: always()
+        run: |
+          echo "## Graph RAG 08 - Financial Crime Network" >> $GITHUB_STEP_SUMMARY
+          echo "- **Date:** $(date -u)" >> $GITHUB_STEP_SUMMARY
+          echo "- **Status:** ${{ job.status }}" >> $GITHUB_STEP_SUMMARY

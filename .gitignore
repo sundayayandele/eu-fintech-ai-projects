@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+chroma_db*/
+*.sqlite
+*.db
+.cag_cache.json
+graph_output/*.json
+incident_log_*.json
+*.log
+.DS_Store

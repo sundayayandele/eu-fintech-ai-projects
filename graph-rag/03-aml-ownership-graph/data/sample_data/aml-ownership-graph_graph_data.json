@@ -1,0 +1,57 @@
+{
+  "entities": [
+    {
+      "name": "EuroTech SA",
+      "type": "Company",
+      "country": "DE"
+    },
+    {
+      "name": "Alpha Holdings Ltd",
+      "type": "Company",
+      "country": "Malta",
+      "shell": true
+    },
+    {
+      "name": "Beta Investments BVI",
+      "type": "Company",
+      "country": "BVI",
+      "high_risk": true
+    },
+    {
+      "name": "Mr. Viktor Petrov",
+      "type": "Person",
+      "nationality": "RU",
+      "pep": true
+    },
+    {
+      "name": "Sanctioned Entity LLC",
+      "type": "Company",
+      "country": "RU",
+      "sanctioned": true
+    }
+  ],
+  "relationships": [
+    {
+      "source": "EuroTech SA",
+      "target": "Alpha Holdings Ltd",
+      "type": "OWNED_BY",
+      "share_pct": 60
+    },
+    {
+      "source": "Alpha Holdings Ltd",
+      "target": "Beta Investments BVI",
+      "type": "OWNED_BY",
+      "share_pct": 75
+    },
+    {
+      "source": "Beta Investments BVI",
+      "target": "Mr. Viktor Petrov",
+      "type": "CONTROLLED_BY"
+    },
+    {
+      "source": "Mr. Viktor Petrov",
+      "target": "Sanctioned Entity LLC",
+      "type": "CONNECTED_TO"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "entities": [
+    {
+      "name": "AWS Europe",
+      "type": "ICTProvider",
+      "service": "Cloud Infrastructure",
+      "critical": true,
+      "ctpp_candidate": true
+    },
+    {
+      "name": "SWIFT",
+      "type": "ICTProvider",
+      "service": "Payment Messaging",
+      "critical": true,
+      "ctpp": true
+    },
+    {
+      "name": "Subcontractor Telecom SA",
+      "type": "SubContractor",
+      "service": "Network",
+      "undisclosed": true,
+      "high_risk": true
+    }
+  ],
+  "relationships": [
+    {
+      "source": "OurBank SA",
+      "target": "AWS Europe",
+      "type": "USES_ICT_SERVICE",
+      "critical": true
+    },
+    {
+      "source": "AWS Europe",
+      "target": "Subcontractor Telecom SA",
+      "type": "SUBCONTRACTS_TO",
+      "disclosed_to_bank": false
+    }
+  ]
+}

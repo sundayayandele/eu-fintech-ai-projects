@@ -1,0 +1,5 @@
+Internal Policy Q&A Bot
+Regulation: Internal / DORA
+
+Please add actual regulatory documents to this folder.
+Supported formats: .txt .pdf .md

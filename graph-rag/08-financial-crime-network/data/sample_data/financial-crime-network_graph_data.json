@@ -1,0 +1,45 @@
+{
+  "entities": [
+    {
+      "name": "Account DE-7890",
+      "type": "Account",
+      "holder": "RestaurantCo GmbH",
+      "flagged": true
+    },
+    {
+      "name": "Account MT-2345",
+      "type": "Account",
+      "bank": "Malta Bank",
+      "high_risk": true
+    },
+    {
+      "name": "Account BVI-5678",
+      "type": "Account",
+      "jurisdiction": "BVI",
+      "high_risk": true
+    }
+  ],
+  "relationships": [
+    {
+      "source": "Account DE-7890",
+      "target": "Account MT-2345",
+      "type": "SENT_FUNDS",
+      "amount_eur": 9800,
+      "just_below_threshold": true
+    },
+    {
+      "source": "Account MT-2345",
+      "target": "Account BVI-5678",
+      "type": "SENT_FUNDS",
+      "amount_eur": 19000,
+      "layering": true
+    },
+    {
+      "source": "Account BVI-5678",
+      "target": "Account MT-2345",
+      "type": "SENT_FUNDS",
+      "amount_eur": 5000,
+      "circular_flow": true
+    }
+  ]
+}

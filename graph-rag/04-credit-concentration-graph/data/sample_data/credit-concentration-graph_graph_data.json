@@ -1,0 +1,37 @@
+{
+  "entities": [
+    {
+      "name": "AutoMaker AG",
+      "type": "Obligor",
+      "sector": "Automotive",
+      "exposure_eur_mn": 450,
+      "ifrs9_stage": 2
+    },
+    {
+      "name": "AutoParts GmbH",
+      "type": "Obligor",
+      "sector": "Automotive",
+      "exposure_eur_mn": 180
+    },
+    {
+      "name": "Sovereign Italy",
+      "type": "Sovereign",
+      "country": "IT",
+      "exposure_eur_bn": 2.4,
+      "rating": "BBB"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "AutoMaker AG",
+      "target": "AutoParts GmbH",
+      "type": "IS_CONNECTED_OBLIGOR",
+      "ownership_pct": 52
+    },
+    {
+      "source": "AutoMaker AG",
+      "target": "Automotive Sector",
+      "type": "BELONGS_TO"
+    }
+  ]
+}

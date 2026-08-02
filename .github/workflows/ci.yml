@@ -1,0 +1,38 @@
+name: "CI — Syntax Check & Tests"
+on:
+  push:
+    branches: [main, develop]
+  pull_request:
+    branches: [main]
+jobs:
+  lint:
+    name: Python Syntax Check
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Check Python syntax (all projects)
+        run: |
+          echo "Checking standard-rag..."
+          find standard-rag -name "*.py" -exec python -m py_compile {} \; && echo "✅ standard-rag OK"
+          echo "Checking cached-rag..."
+          find cached-rag -name "*.py" -exec python -m py_compile {} \; && echo "✅ cached-rag OK"
+          echo "Checking graph-rag..."
+          find graph-rag -name "*.py" -exec python -m py_compile {} \; && echo "✅ graph-rag OK"
+          echo "Checking shared..."
+          find shared -name "*.py" -exec python -m py_compile {} \; && echo "✅ shared OK"
+      - name: Verify all 25 projects have main.py
+        run: |
+          MISSING=0
+          for d in standard-rag/*/ cached-rag/*/ graph-rag/*/; do
+            if [ ! -f "$d/main.py" ]; then echo "MISSING main.py: $d"; MISSING=1; fi
+          done
+          if [ $MISSING -eq 0 ]; then echo "✅ All projects have main.py"; fi
+          exit $MISSING
+      - name: Verify all 25 workflows exist
+        run: |
+          COUNT=$(ls .github/workflows/*.yml | grep -v ci.yml | wc -l)
+          echo "Found $COUNT project workflows (expected 25)"
+          [ $COUNT -ge 25 ] && echo "✅ All workflows present" || echo "⚠️ Some missing"

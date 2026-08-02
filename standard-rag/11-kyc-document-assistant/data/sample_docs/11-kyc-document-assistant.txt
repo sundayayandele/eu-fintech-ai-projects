@@ -1,0 +1,5 @@
+KYC Document Assistant
+Regulation: AML / KYC / AMLD6
+
+Please add actual regulatory documents to this folder.
+Supported formats: .txt .pdf .md

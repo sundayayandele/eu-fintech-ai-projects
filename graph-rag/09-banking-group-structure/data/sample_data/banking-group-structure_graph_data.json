@@ -1,0 +1,40 @@
+{
+  "entities": [
+    {
+      "name": "Group TopCo SA",
+      "type": "HoldingCompany",
+      "country": "LU",
+      "listed": true
+    },
+    {
+      "name": "Bank Subsidiary DE",
+      "type": "CreditInstitution",
+      "country": "DE",
+      "regulator": "BaFin/ECB"
+    },
+    {
+      "name": "Bank Subsidiary FR",
+      "type": "CreditInstitution",
+      "country": "FR",
+      "regulator": "ACPR/ECB"
+    },
+    {
+      "name": "ECB SSM",
+      "type": "Regulator",
+      "scope": "Significant Institutions"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "Group TopCo SA",
+      "target": "Bank Subsidiary DE",
+      "type": "IS_PARENT_OF",
+      "ownership_pct": 100
+    },
+    {
+      "source": "Bank Subsidiary DE",
+      "target": "ECB SSM",
+      "type": "REGULATED_BY"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+Regulatory Change Monitor
+Regulation: Multi-regulation
+
+Please add actual regulatory documents to this folder.
+Supported formats: .txt .pdf .md

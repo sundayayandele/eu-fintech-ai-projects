@@ -1,0 +1,5 @@
+DORA Compliance Assistant
+Regulation: DORA (EU 2022/2554)
+
+Please add actual regulatory documents to this folder.
+Supported formats: .txt .pdf .md

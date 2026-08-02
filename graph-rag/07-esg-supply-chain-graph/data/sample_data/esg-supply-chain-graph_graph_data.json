@@ -1,0 +1,38 @@
+{
+  "entities": [
+    {
+      "name": "AutoMaker AG",
+      "type": "Corporate",
+      "sector": "Automotive",
+      "scope1_tco2e": 450000,
+      "eu_taxonomy_aligned_pct": 28
+    },
+    {
+      "name": "Steel Supplier GmbH",
+      "type": "Supplier",
+      "sector": "Metals",
+      "scope1_tco2e": 890000,
+      "fossil_fuel_exposure": true
+    },
+    {
+      "name": "Green Energy SA",
+      "type": "Corporate",
+      "sector": "Renewables",
+      "eu_taxonomy_aligned_pct": 95
+    }
+  ],
+  "relationships": [
+    {
+      "source": "OurBank SA",
+      "target": "AutoMaker AG",
+      "type": "FINANCED_COMPANY",
+      "exposure_eur_mn": 450
+    },
+    {
+      "source": "AutoMaker AG",
+      "target": "Steel Supplier GmbH",
+      "type": "SUPPLIES_FROM",
+      "scope3_category": "Category 1"
+    }
+  ]
+}

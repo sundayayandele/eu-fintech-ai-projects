@@ -1,0 +1,5 @@
+EU AI Act Risk Classifier
+Regulation: EU AI Act (EU 2024/1689)
+
+Please add actual regulatory documents to this folder.
+Supported formats: .txt .pdf .md

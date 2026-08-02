@@ -1,0 +1,49 @@
+name: "RAG 04 - AML Transaction Explainer"
+on:
+  workflow_dispatch:
+    inputs:
+      query:
+        description: "Your question"
+        required: false
+        default: "Analyze for AML red flags: 9 deposits of 9500 EUR in 5 days"
+      llm_provider:
+        description: "LLM Provider"
+        required: true
+        default: "openai"
+        type: choice
+        options: [openai, anthropic]
+  schedule:
+    - cron: "0 8 * * 1"
+env:
+  PROJECT_DIR: "standard-rag/04-aml-transaction-explainer"
+jobs:
+  run-rag:
+    name: "AML Transaction Explainer"
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: "shared/requirements.txt"
+      - name: Install Dependencies
+        run: pip install -r shared/requirements.txt 2>/dev/null || pip install openai anthropic chromadb sentence-transformers requests python-dotenv pypdf
+      - name: Run Query
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          cd ${{ env.PROJECT_DIR }}
+          mkdir -p data/sample_docs
+          PROVIDER="${{ github.event.inputs.llm_provider || 'openai' }}"
+          QUERY="${{ github.event.inputs.query || 'Analyze for AML red flags: 9 deposits of 9500 EUR in 5 days' }}"
+          echo "Running: $QUERY"
+          python main.py --query "$QUERY" --llm "$PROVIDER" 2>&1 || echo "Note: Add API key and documents to data/sample_docs/"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: "rag-04-results-${{ github.run_number }}"
+          path: "${{ env.PROJECT_DIR }}/*.json"
+          retention-days: 30

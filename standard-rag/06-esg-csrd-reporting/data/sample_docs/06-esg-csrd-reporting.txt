@@ -1,0 +1,5 @@
+ESG/CSRD Reporting Assistant
+Regulation: CSRD / SFDR / EU Taxonomy
+
+Please add actual regulatory documents to this folder.
+Supported formats: .txt .pdf .md

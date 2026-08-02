@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>EU FinTech AI Projects — Complete Guide</title>
+<style>
+:root{--blue:#1a3a6b;--gold:#c8a951;--green:#1a7a4a;--red:#c0392b;--purple:#6c3483;--teal:#0e7490;--bg:#f8f9fc;--border:#dde3ee;--text:#1c2233;}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:'Segoe UI',Arial,sans-serif;color:var(--text);background:var(--bg);line-height:1.65;}
+header{background:linear-gradient(135deg,var(--blue) 0%,#0a1f44 100%);color:#fff;padding:52px 32px 44px;text-align:center;}
+header h1{font-size:2.6rem;font-weight:800;margin-bottom:10px;letter-spacing:-0.5px;}
+header p{font-size:1.15rem;opacity:.88;max-width:720px;margin:0 auto 18px;}
+.badges{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:14px;}
+.badge{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);color:#fff;padding:4px 14px;border-radius:20px;font-size:.8rem;}
+nav{background:var(--blue);display:flex;flex-wrap:wrap;border-top:1px solid rgba(255,255,255,.1);padding:0 12px;}
+nav a{color:rgba(255,255,255,.8);text-decoration:none;padding:12px 14px;font-size:.86rem;white-space:nowrap;}
+nav a:hover{color:#fff;background:rgba(255,255,255,.1);}
+.container{max-width:1160px;margin:0 auto;padding:40px 24px;}
+h2{font-size:1.65rem;color:var(--blue);border-left:4px solid var(--gold);padding-left:14px;margin:52px 0 20px;}
+h3{font-size:1.18rem;color:var(--blue);margin:28px 0 12px;}
+h4{font-size:1rem;color:#2c3e6a;margin:18px 0 8px;font-weight:600;}
+p{margin-bottom:13px;}
+ul,ol{margin:10px 0 14px 24px;}
+li{margin-bottom:5px;}
+code{background:#edf0f9;padding:2px 7px;border-radius:4px;font-family:Consolas,monospace;font-size:.87em;color:var(--blue);}
+pre{background:#0f1829;color:#c9d3e8;padding:20px;border-radius:8px;overflow-x:auto;margin:14px 0;font-size:.86rem;border-left:3px solid var(--gold);}
+pre code{background:none;color:inherit;padding:0;}
+table{width:100%;border-collapse:collapse;margin:14px 0 22px;font-size:.88rem;}
+th{background:var(--blue);color:#fff;padding:10px 14px;text-align:left;font-weight:600;}
+td{padding:9px 14px;border-bottom:1px solid var(--border);}
+tr:hover td{background:#edf1fb;}
+.info{background:#e8f0fe;border-left:4px solid #4285f4;padding:15px 20px;border-radius:0 8px 8px 0;margin:14px 0;}
+.warn{background:#fff8e1;border-left:4px solid #f59e0b;padding:15px 20px;border-radius:0 8px 8px 0;margin:14px 0;}
+.success{background:#e6f4ea;border-left:4px solid var(--green);padding:15px 20px;border-radius:0 8px 8px 0;margin:14px 0;}
+.danger{background:#fdecea;border-left:4px solid var(--red);padding:15px 20px;border-radius:0 8px 8px 0;margin:14px 0;}
+.grid3{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px;margin:20px 0;}
+.card{background:#fff;border:1px solid var(--border);border-radius:10px;padding:20px;box-shadow:0 2px 8px rgba(0,0,0,.05);transition:transform .15s,box-shadow .15s;}
+.card:hover{transform:translateY(-2px);box-shadow:0 6px 20px rgba(26,58,107,.11);}
+.card h4{color:var(--blue);margin-top:0;}
+.tag{display:inline-block;padding:2px 10px;border-radius:12px;font-size:.73rem;font-weight:700;margin:2px;}
+.t-rag{background:#dbeafe;color:#1e40af;}
+.t-cag{background:#d1fae5;color:#065f46;}
+.t-graph{background:#f3e8ff;color:#6b21a8;}
+.t-beg{background:#f0fdf4;color:#166534;border:1px solid #86efac;}
+.t-int{background:#fefce8;color:#854d0e;border:1px solid #fde047;}
+.t-adv{background:#fef2f2;color:#991b1b;border:1px solid #fca5a5;}
+.paradigm-box{background:#fff;border:2px solid var(--border);border-radius:12px;padding:24px;margin:14px 0;}
+.paradigm-box.rag{border-color:#1e40af;}
+.paradigm-box.cag{border-color:#065f46;}
+.paradigm-box.graph{border-color:#6b21a8;}
+.paradigm-box h3{margin-top:0;}
+.paradigm-box.rag h3{color:#1e40af;}
+.paradigm-box.cag h3{color:#065f46;}
+.paradigm-box.graph h3{color:#6b21a8;}
+.flow{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin:10px 0;font-size:.84rem;}
+.flow-step{background:var(--blue);color:#fff;padding:5px 12px;border-radius:6px;font-weight:600;}
+.flow-arrow{color:var(--gold);font-size:1.1rem;font-weight:700;}
+.step-list{counter-reset:step;}
+.step-item{display:flex;gap:16px;margin-bottom:22px;padding-bottom:22px;border-bottom:1px dashed var(--border);}
+.step-item:last-child{border-bottom:none;}
+.step-num{counter-increment:step;min-width:38px;height:38px;background:var(--blue);color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:1rem;flex-shrink:0;}
+.step-body h4{margin-top:2px;font-size:1rem;color:var(--blue);}
+.graph-visual{background:#0f1829;border-radius:10px;padding:20px;color:#7dd3fc;font-family:Consolas,monospace;font-size:.84rem;margin:14px 0;line-height:1.8;}
+.graph-visual .entity{color:#86efac;}
+.graph-visual .rel{color:#fde68a;}
+.graph-visual .flag{color:#fca5a5;}
+.toc{background:#fff;border:1px solid var(--border);border-radius:10px;padding:24px;margin:24px 0;}
+.toc h3{margin-top:0;color:var(--blue);}
+.toc ol{columns:2;column-gap:32px;}
+.toc li{margin-bottom:6px;}
+.toc a{color:var(--blue);text-decoration:none;}
+.toc a:hover{text-decoration:underline;}
+footer{background:var(--blue);color:rgba(255,255,255,.7);text-align:center;padding:32px;margin-top:60px;font-size:.86rem;}
+footer a{color:var(--gold);}
+@media(max-width:700px){header h1{font-size:1.7rem;}.toc ol{columns:1;}.grid3{grid-template-columns:1fr;}}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>🏦 EU FinTech AI Projects</h1>
+  <p>25 RAG, CAG &amp; Graph RAG projects for EU financial institutions. Complete step-by-step guide for beginners — no prior AI experience needed.</p>
+  <div class="badges">
+    <span class="badge">📁 25 Projects</span>
+    <span class="badge">🔄 25 GitHub Actions</span>
+    <span class="badge">🕸️ 10 Graph RAG</span>
+    <span class="badge">🖥️ Ollama Local LLM</span>
+    <span class="badge">🇪🇺 DORA · AI Act · MiFID II · GDPR · AML</span>
+    <span class="badge">📅 2026</span>
+  </div>
+</header>
+
+<nav>
+  <a href="#concepts">Concepts</a>
+  <a href="#graph-rag">Graph RAG</a>
+  <a href="#setup">Setup</a>
+  <a href="#cloud">Cloud LLM</a>
+  <a href="#ollama">Ollama</a>
+  <a href="#actions">GitHub Actions</a>
+  <a href="#standard-rag">Standard RAG</a>
+  <a href="#cached-rag">Cached RAG</a>
+  <a href="#graph-projects">Graph RAG Projects</a>
+  <a href="#security">Security</a>
+</nav>
+
+<div class="container">
+
+<div class="toc">
+  <h3>📖 Table of Contents</h3>
+  <ol>
+    <li><a href="#concepts">The Three AI Paradigms</a></li>
+    <li><a href="#graph-rag">Graph RAG Deep Dive</a></li>
+    <li><a href="#setup">Installation &amp; Setup</a></li>
+    <li><a href="#cloud">Cloud LLM (OpenAI / Claude)</a></li>
+    <li><a href="#ollama">Self-Hosted (Ollama)</a></li>
+    <li><a href="#actions">GitHub Actions (Zero Setup)</a></li>
+    <li><a href="#standard-rag">13 Standard RAG Projects</a></li>
+    <li><a href="#cached-rag">2 Cached RAG Projects</a></li>
+    <li><a href="#graph-projects">10 Graph RAG Projects</a></li>
+    <li><a href="#add-docs">Adding Your Own Documents</a></li>
+    <li><a href="#security">Security &amp; GDPR</a></li>
+    <li><a href="#regs">EU Regulatory Reference</a></li>
+  </ol>
+</div>
+
+<!-- ============================================================ -->
+<h2 id="concepts">🧠 The Three AI Paradigms</h2>
+<!-- ============================================================ -->
+
+<p>This repository contains three different approaches to AI-powered compliance. Understanding which to use is the key first step.</p>
+
+<div class="paradigm-box rag">
+  <h3>📚 Standard RAG — Retrieval-Augmented Generation</h3>
+  <p><strong>Analogy:</strong> A very smart librarian. You ask a question, they search thousands of documents, pull the 5 most relevant pages, and write you a clear answer with citations.</p>
+  <div class="flow">
+    <span class="flow-step">Documents</span><span class="flow-arrow">→</span>
+    <span class="flow-step">Chunks</span><span class="flow-arrow">→</span>
+    <span class="flow-step">Embeddings</span><span class="flow-arrow">→</span>
+    <span class="flow-step">Vector Search</span><span class="flow-arrow">→</span>
+    <span class="flow-step">Top-5 Chunks</span><span class="flow-arrow">→</span>
+    <span class="flow-step">LLM Answer</span>
+  </div>
+  <p><strong>Best for:</strong> "What does DORA Article 18 say?" | "Which AI systems are high-risk under the EU AI Act?" | Large document collections updated frequently.</p>
+</div>
+
+<div class="paradigm-box cag">
+  <h3>⚡ CAG — Cache-Augmented Generation</h3>
+  <p><strong>Analogy:</strong> Giving the AI the entire book to read once, then asking unlimited questions. No search step — everything is already in memory.</p>
+  <div class="flow">
+    <span class="flow-step">All Documents</span><span class="flow-arrow">→</span>
+    <span class="flow-step">Full Context Window</span><span class="flow-arrow">→</span>
+    <span class="flow-step">Ask Questions</span><span class="flow-arrow">→</span>
+    <span class="flow-step">Instant Answers</span>
+  </div>
+  <p><strong>Best for:</strong> "Analyse this specific annual report" | "Query the SEPA rulebook" | Small, stable document sets (under ~200 pages).</p>
+</div>
+
+<div class="paradigm-box graph">
+  <h3>🕸️ Graph RAG — Knowledge Graph + RAG</h3>
+  <p><strong>Analogy:</strong> Instead of reading documents, you build a <em>map</em> of how all entities connect to each other. Then you ask: "Follow this map from Customer A — who are they ultimately connected to?"</p>
+  <div class="flow">
+    <span class="flow-step">Data</span><span class="flow-arrow">→</span>
+    <span class="flow-step">Knowledge Graph</span><span class="flow-arrow">→</span>
+    <span class="flow-step">Graph Traversal</span><span class="flow-arrow">→</span>
+    <span class="flow-step">Connected Context</span><span class="flow-arrow">→</span>
+    <span class="flow-step">LLM Answer + Path</span>
+  </div>
+  <p><strong>Best for:</strong> "Is Customer X connected to sanctioned entities?" | Ownership chains | Counterparty networks | Anything requiring multi-hop relationship traversal.</p>
+</div>
+
+<table>
+  <thead><tr><th>Factor</th><th>Standard RAG</th><th>CAG</th><th>Graph RAG</th></tr></thead>
+  <tbody>
+    <tr><td>Document volume</td><td>Any size</td><td>Small (&lt;200 pages)</td><td>Structured data/entities</td></tr>
+    <tr><td>Key strength</td><td>Text search with citations</td><td>Full-document analysis</td><td>Relationship traversal</td></tr>
+    <tr><td>When to use</td><td>Regulation Q&amp;A</td><td>Annual report analysis</td><td>Network/ownership/risk graphs</td></tr>
+    <tr><td>Projects</td><td>01-09, 11, 13-15</td><td>10, 12</td><td>GRAG 01-10</td></tr>
+  </tbody>
+</table>
+
+<!-- ============================================================ -->
+<h2 id="graph-rag">🕸️ Graph RAG Deep Dive</h2>
+<!-- ============================================================ -->
+
+<h3>Why Graph RAG is a Game-Changer for Finance</h3>
+<p>Financial risk is inherently <strong>networked</strong>. A suspicious transaction is not suspicious on its own — it becomes suspicious when connected across accounts, beneficial owners, jurisdictions, and time windows.</p>
+
+<h4>AML Example — Standard RAG vs Graph RAG</h4>
+<div class="graph-visual">
+<span style="color:#94a3b8">STANDARD RAG:</span><br>
+Query: "Is EuroTech SA connected to sanctioned entities?"<br>
+Result: Found 2 documents mentioning EuroTech SA. <span style="color:#fca5a5">No sanctions mentioned.</span> ← MISSES IT<br><br>
+<span style="color:#94a3b8">GRAPH RAG:</span><br>
+Query: Same question — traverses ownership graph<br><br>
+<span class="entity">EuroTech SA</span> <span class="rel">→[OWNED_BY 60%]→</span> <span class="entity">Alpha Holdings (Malta)</span><br>
+&nbsp;&nbsp;<span class="rel">→[OWNED_BY 75%]→</span> <span class="entity">Beta Investments BVI</span> <span class="flag">⚠️ high-risk</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;<span class="rel">→[CONTROLLED_BY]→</span> <span class="entity">Gamma Trust (Cayman)</span> <span class="flag">⚠️ high-risk</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="rel">→[CONTROLLED_BY]→</span> <span class="entity">Mr. Viktor Petrov</span> <span class="flag">⚠️ PEP</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="rel">→[CONNECTED_TO]→</span> <span class="entity">Sanctioned Entity LLC</span> <span class="flag">🚨 SANCTIONED</span><br><br>
+Result: "EuroTech SA has a 5-hop connection to a sanctioned entity via a PEP-controlled<br>
+offshore structure. Enhanced Due Diligence required under AMLD6 Art.18."
+</div>
+
+<h3>How the Graph RAG Engine Works</h3>
+<pre><code>from shared.utils.graph_rag_engine import GraphRAGEngine, GraphRAGConfig
+
+# 1. Initialize
+engine = GraphRAGEngine(GraphRAGConfig(llm_provider="openai", max_hops=5))
+
+# 2. Build knowledge graph from your data
+engine.build_graph_from_json("./data/sample_data/entities.json")
+# OR: auto-extract from text using LLM
+engine.build_graph_from_text("Your regulatory document or report text here...")
+
+# 3. Query — the engine traverses the graph first, then asks the LLM
+result = engine.query(
+    question="Is this customer connected to sanctioned parties?",
+    start_entity="EuroTech SA",  # Start graph traversal here
+    max_hops=5                    # Follow chains up to 5 relationship hops
+)
+
+print(result.answer)             # LLM analysis with graph path evidence
+print(result.relationship_path)  # The actual traversal path found
+print(result.entities_found)     # All entities discovered
+print(result.risk_score)         # 0.0 – 1.0 risk flag score
+
+# 4. Find shortest path between two specific entities
+path = engine.find_connection("OurBank SA", "Sanctioned Entity LLC")
+print(path.answer)</code></pre>
+
+<h3>JSON Data Format for Your Knowledge Graph</h3>
+<pre><code>{
+  "entities": [
+    {"name": "Customer ABC", "type": "Company", "country": "DE"},
+    {"name": "Shell Corp BVI", "type": "Company", "country": "BVI", "high_risk": true},
+    {"name": "Mr. Big Boss", "type": "Person", "nationality": "RU", "pep": true}
+  ],
+  "relationships": [
+    {"source": "Customer ABC", "target": "Shell Corp BVI",
+     "type": "OWNED_BY", "share_pct": 100},
+    {"source": "Shell Corp BVI", "target": "Mr. Big Boss",
+     "type": "CONTROLLED_BY", "role": "Beneficial Owner"}
+  ]
+}</code></pre>
+
+<!-- ============================================================ -->
+<h2 id="setup">🚀 Installation &amp; Setup</h2>
+<!-- ============================================================ -->
+
+<div class="step-list">
+  <div class="step-item">
+    <div class="step-num">1</div>
+    <div class="step-body">
+      <h4>Install Python 3.10+</h4>
+      <p><strong>Windows:</strong> Download from <a href="https://python.org/downloads">python.org</a> — check "Add to PATH"</p>
+      <p><strong>Mac:</strong> <code>brew install python@3.11</code></p>
+      <p><strong>Linux:</strong> <code>sudo apt install python3.11 python3.11-pip python3.11-venv</code></p>
+      <p>Verify: <code>python --version</code> → should show 3.10 or higher</p>
+    </div>
+  </div>
+  <div class="step-item">
+    <div class="step-num">2</div>
+    <div class="step-body">
+      <h4>Clone the Repository</h4>
+      <pre><code>git clone https://github.com/YOUR_USERNAME/eu-fintech-ai-projects.git
+cd eu-fintech-ai-projects</code></pre>
+    </div>
+  </div>
+  <div class="step-item">
+    <div class="step-num">3</div>
+    <div class="step-body">
+      <h4>Create Virtual Environment</h4>
+      <pre><code># Mac/Linux:
+python -m venv venv && source venv/bin/activate
+# Windows:
+python -m venv venv && venv\Scripts\activate</code></pre>
+    </div>
+  </div>
+  <div class="step-item">
+    <div class="step-num">4</div>
+    <div class="step-body">
+      <h4>Install Dependencies</h4>
+      <pre><code># For Standard RAG + CAG projects:
+pip install -r shared/requirements.txt
+
+# For Graph RAG projects:
+pip install -r shared/requirements-graph-rag.txt</code></pre>
+    </div>
+  </div>
+  <div class="step-item">
+    <div class="step-num">5</div>
+    <div class="step-body">
+      <h4>Configure API Key</h4>
+      <pre><code>cp .env.example .env
+# Edit .env:
+OPENAI_API_KEY=sk-...        # Get at platform.openai.com
+ANTHROPIC_API_KEY=sk-ant-... # Get at console.anthropic.com</code></pre>
+    </div>
+  </div>
+  <div class="step-item">
+    <div class="step-num">6</div>
+    <div class="step-body">
+      <h4>Run Your First Project!</h4>
+      <pre><code># Standard RAG — DORA Compliance Assistant
+cd standard-rag/01-dora-compliance-assistant
+python main.py --query "What are DORA's ICT incident reporting requirements?"
+
+# Graph RAG — AML Ownership Investigation
+cd graph-rag/03-aml-ownership-graph
+python main.py --trace "EuroTech SA"</code></pre>
+    </div>
+  </div>
+</div>
+
+<!-- ============================================================ -->
+<h2 id="cloud">☁️ Cloud LLM (OpenAI / Anthropic)</h2>
+<!-- ============================================================ -->
+
+<div class="success"><strong>✅ Easiest to get started.</strong> No GPU needed. Costs ~€0.01–0.05 per query.</div>
+
+<table>
+  <thead><tr><th>Model</th><th>Cost/Query</th><th>Quality</th><th>Best For</th></tr></thead>
+  <tbody>
+    <tr><td>GPT-4o</td><td>~€0.02–0.05</td><td>⭐⭐⭐⭐⭐</td><td>Complex compliance analysis, Graph RAG</td></tr>
+    <tr><td>GPT-4o-mini</td><td>~€0.001</td><td>⭐⭐⭐⭐</td><td>High-volume Q&amp;A, testing</td></tr>
+    <tr><td>Claude Sonnet 4.5</td><td>~€0.03–0.08</td><td>⭐⭐⭐⭐⭐</td><td>Detailed regulatory analysis</td></tr>
+    <tr><td>Claude Haiku</td><td>~€0.001–0.005</td><td>⭐⭐⭐⭐</td><td>Customer support chatbot</td></tr>
+  </tbody>
+</table>
+
+<pre><code># OpenAI — any project
+python main.py --query "..." --llm openai --model gpt-4o
+python main.py --query "..." --llm openai --model gpt-4o-mini  # cheaper
+
+# Anthropic — any project
+python main.py --query "..." --llm anthropic --model claude-sonnet-4-20250514
+
+# Interactive session
+python main.py --interactive --llm openai</code></pre>
+
+<!-- ============================================================ -->
+<h2 id="ollama">🖥️ Self-Hosted (Ollama) — Free &amp; GDPR-Safe</h2>
+<!-- ============================================================ -->
+
+<div class="success"><strong>✅ Completely free. Data never leaves your servers.</strong> Essential for any project processing personal or sensitive financial data.</div>
+
+<pre><code># Install Ollama
+curl -fsSL https://ollama.ai/install.sh | sh    # Linux/Mac
+# Windows: download from https://ollama.ai/download
+
+# Pull a model (download once)
+ollama pull mistral          # 7B — good, works on 8GB RAM
+ollama pull llama3.1         # 8B — better, needs 10GB RAM
+ollama pull llama3.1:70b     # 70B — excellent, needs 40GB RAM
+
+# Run any project locally
+python main.py --llm ollama --model mistral --interactive</code></pre>
+
+<table>
+  <thead><tr><th>Model</th><th>RAM Needed</th><th>Quality</th><th>Recommendation</th></tr></thead>
+  <tbody>
+    <tr><td><code>mistral</code></td><td>8 GB</td><td>Good</td><td>Start here</td></tr>
+    <tr><td><code>llama3.1</code></td><td>10 GB</td><td>Very Good</td><td>Recommended</td></tr>
+    <tr><td><code>mixtral</code></td><td>26 GB</td><td>Excellent</td><td>Production use</td></tr>
+    <tr><td><code>llama3.1:70b</code></td><td>40 GB</td><td>Excellent</td><td>Best quality</td></tr>
+  </tbody>
+</table>
+
+<!-- ============================================================ -->
+<h2 id="actions">🔄 GitHub Actions — Zero Local Install</h2>
+<!-- ============================================================ -->
+
+<div class="info"><strong>ℹ️ Run all 25 projects without installing anything.</strong> GitHub provides free compute. Just fork and add secrets.</div>
+
+<div class="step-list">
+  <div class="step-item">
+    <div class="step-num">1</div>
+    <div class="step-body"><h4>Fork the Repository</h4><p>Click <strong>Fork</strong> on GitHub → your account.</p></div>
+  </div>
+  <div class="step-item">
+    <div class="step-num">2</div>
+    <div class="step-body">
+      <h4>Add API Key Secrets</h4>
+      <p>Settings → Secrets and variables → Actions → New repository secret<br>
+      Add: <code>OPENAI_API_KEY</code> and/or <code>ANTHROPIC_API_KEY</code></p>
+    </div>
+  </div>
+  <div class="step-item">
+    <div class="step-num">3</div>
+    <div class="step-body"><h4>Enable Actions</h4><p>Actions tab → "I understand my workflows, go ahead and enable them"</p></div>
+  </div>
+  <div class="step-item">
+    <div class="step-num">4</div>
+    <div class="step-body">
+      <h4>Run a Workflow</h4>
+      <p>Actions tab → Select a workflow (e.g. "DORA Compliance Assistant") → <strong>Run workflow</strong> → Enter your question → <strong>Run workflow</strong></p>
+    </div>
+  </div>
+  <div class="step-item">
+    <div class="step-num">5</div>
+    <div class="step-body"><h4>Download Results</h4><p>Click the completed run → scroll to <strong>Artifacts</strong> → download report ZIP</p></div>
+  </div>
+</div>
+
+<!-- ============================================================ -->
+<h2 id="standard-rag">📚 Standard RAG Projects (13)</h2>
+<!-- ============================================================ -->
+
+<div class="grid3">
+
+<div class="card">
+  <h4>🔒 01 — DORA Compliance Assistant</h4>
+  <span class="tag t-rag">RAG</span><span class="tag t-beg">Beginner</span>
+  <p>Query DORA requirements, run automated compliance audit checklists, generate reporting timelines.</p>
+  <pre style="font-size:.78rem;padding:10px;"><code>python main.py --query "DORA TLPT requirements"
+python main.py --interactive</code></pre>
+  <p style="font-size:.82rem;color:#666;"><strong>Regulation:</strong> DORA EU 2022/2554</p>
+</div>
+
+<div class="card">
+  <h4>🤖 02 — EU AI Act Risk Classifier</h4>
+  <span class="tag t-rag">RAG</span><span class="tag t-beg">Beginner</span>
+  <p>Classify any AI system by EU AI Act risk level. Generates full conformity assessment requirements.</p>
+  <pre style="font-size:.78rem;padding:10px;"><code>python main.py --query "Is AML detection AI high-risk?"</code></pre>
+  <p style="font-size:.82rem;color:#666;"><strong>Regulation:</strong> EU AI Act 2024/1689</p>
+</div>
+
+<div class="card">
+  <h4>📈 03 — MiFID II Trade Surveillance</h4>
+  <span class="tag t-rag">RAG</span><span class="tag t-int">Intermediate</span>
+  <p>Transaction reporting rules, market abuse detection (MAR), best execution monitoring.</p>
+  <pre style="font-size:.78rem;padding:10px;"><code>python main.py --query "Art.26 reporting deadlines"</code></pre>
+  <p style="font-size:.82rem;color:#666;"><strong>Regulation:</strong> MiFID II / MAR</p>
+</div>
+
+<div class="card">
+  <h4>🕵️ 04 — AML Transaction Explainer</h4>
+  <span class="tag t-rag">RAG</span><span class="tag t-beg">Beginner</span>
+  <p>Analyze transactions for AML red flags. Classifies risk and generates SAR guidance.</p>
+  <pre style="font-size:.78rem;padding:10px;"><code>python main.py --query "10x deposits €9,800: AML risk?"</code></pre>
+  <p style="font-size:.82rem;color:#666;"><strong>Regulation:</strong> AMLD6 / AMLA</p>
+</div>
+
+<div class="card">
+  <h4>🔐 05 — GDPR Data Audit Assistant</h4>
+  <span class="tag t-rag">RAG</span><span class="tag t-beg">Beginner</span>
+  <p>Lawful basis, data subject rights, breach notification timelines, DPIA requirements.</p>
+  <pre style="font-size:.78rem;padding:10px;"><code>python main.py --query "Lawful basis for AML data processing"</code></pre>
+  <p style="font-size:.82rem;color:#666;"><strong>Regulation:</strong> GDPR</p>
+</div>
+
+<div class="card">
+  <h4>🌱 06 — ESG/CSRD Reporting</h4>
+  <span class="tag t-rag">RAG</span><span class="tag t-int">Intermediate</span>
+  <p>Navigate CSRD, SFDR, and EU Taxonomy obligations. Double materiality, ESRS standards.</p>
+  <pre style="font-size:.78rem;padding:10px;"><code>python main.py --query "CSRD scope for large banks 2025"</code></pre>
+  <p style="font-size:.82rem;color:#666;"><strong>Regulation:</strong> CSRD / SFDR / EU Taxonomy</p>
+</div>
+
+<div class="card">
+  <h4>💬 07 — Customer Support Chatbot</h4>
+  <span class="tag t-rag">RAG</span><span class="tag t-beg">Beginner</span>
+  <p>Customer-facing bot: unauthorized payments, SCA rights, account access, GDPR requests.</p>
+  <pre style="font-size:.78rem;padding:10px;"><code>python main.py --interactive  # Simulate customer chat</code></pre>
+  <p style="font-size:.82rem;color:#666;"><strong>Regulation:</strong> PSD2 / MiFID / GDPR</p>
+</div>
+
+<div class="card">
+  <h4>📊 08 — Credit Risk Q&amp;A</h4>
+  <span class="tag t-rag">RAG</span><span class="tag t-int">Intermediate</span>
+  <p>CRR III output floor, IRB model requirements, IFRS 9 ECL staging, large exposure limits.</p>
+  <pre style="font-size:.78rem;padding:10px;"><code>python main.py --query "CRR III output floor impact on IRB"</code></pre>
+  <p style="font-size:.82rem;color:#666;"><strong>Regulation:</strong> CRR III / Basel IV / IFRS 9</p>
+</div>
+
+<div class="card">
+  <h4>💳 09 — PSD2 Open Banking Bot</h4>
+  <span class="tag t-rag">RAG</span><span class="tag t-beg">Beginner</span>
+  <p>SCA requirements, exemptions, XS2A open banking, AISP/PISP licensing, PSD3 updates.</p>
+  <pre style="font-size:.78rem;padding:10px;"><code>python main.py --query "SCA exemptions for subscriptions"</code></pre>
+  <p style="font-size:.82rem;color:#666;"><strong>Regulation:</strong> PSD2 / PSD3</p>
+</div>
+
+<div class="card">
+  <h4>📋 11 — KYC Document Assistant</h4>
+  <span class="tag t-rag">RAG</span><span class="tag t-beg">Beginner</span>
+  <p>Generate KYC document checklists for any customer type. PEP screening, EDD requirements.</p>
+  <pre style="font-size:.78rem;padding:10px;"><code>python main.py --query "KYC docs for offshore company with complex structure"</code></pre>
+  <p style="font-size:.82rem;color:#666;"><strong>Regulation:</strong> AMLD6 / AML</p>
+</div>
+
+<div class="card">
+  <h4>📰 13 — Regulatory Change Monitor</h4>
+  <span class="tag t-rag">RAG</span><span class="tag t-adv">Advanced</span>
+  <p>Ingest EBA/ECB/ESMA publications and generate structured regulatory intelligence digests.</p>
+  <pre style="font-size:.78rem;padding:10px;"><code>python main.py --query "Key EU regulatory changes Q1 2026"</code></pre>
+  <p style="font-size:.82rem;color:#666;"><strong>Regulation:</strong> Multi-regulation</p>
+</div>
+
+<div class="card">
+  <h4>📁 14 — Internal Policy Q&amp;A</h4>
+  <span class="tag t-rag">RAG</span><span class="tag t-beg">Beginner</span>
+  <p>Load your bank's internal policies. Staff ask questions in plain language — instant answers.</p>
+  <pre style="font-size:.78rem;padding:10px;"><code>python main.py --query "Expense approval over €5,000?"</code></pre>
+  <p style="font-size:.82rem;color:#666;"><strong>Regulation:</strong> Internal / DORA</p>
+</div>
+
+<div class="card" style="border-color:var(--red);">
+  <h4>🚨 15 — DORA Incident Response</h4>
+  <span class="tag t-rag">RAG+CAG</span><span class="tag t-int">Intermediate</span>
+  <p><strong>Use during live incidents!</strong> Classifies severity, generates reporting timelines, saves incident log.</p>
+  <pre style="font-size:.78rem;padding:10px;"><code>python main.py --query "Core banking down 5h, all customers affected"</code></pre>
+  <p style="font-size:.82rem;color:#666;"><strong>Regulation:</strong> DORA</p>
+</div>
+
+</div>
+
+<!-- ============================================================ -->
+<h2 id="cached-rag">⚡ Cached RAG Projects (2)</h2>
+<!-- ============================================================ -->
+
+<div class="grid3">
+<div class="card">
+  <h4>📑 10 — Financial Report Analyzer</h4>
+  <span class="tag t-cag">CAG</span><span class="tag t-int">Intermediate</span>
+  <p>Load a complete annual report or Pillar 3 disclosure into context and ask deep analytical questions.</p>
+  <pre style="font-size:.78rem;padding:10px;"><code>python main.py --summarize  # Executive summary
+python main.py --query "CET1 ratio trend and drivers"</code></pre>
+</div>
+<div class="card">
+  <h4>💶 12 — SEPA Payment Guide</h4>
+  <span class="tag t-cag">CAG</span><span class="tag t-beg">Beginner</span>
+  <p>Full SEPA rulebook (SCT, SDD, SCT Inst) loaded into context. Query R-transaction codes, timelines, limits.</p>
+  <pre style="font-size:.78rem;padding:10px;"><code>python main.py --query "SCT Inst limit and processing time"</code></pre>
+</div>
+</div>
+
+<!-- ============================================================ -->
+<h2 id="graph-projects">🕸️ Graph RAG Projects (10) — NEW</h2>
+<!-- ============================================================ -->
+
+<div class="info">These projects use <strong>knowledge graphs</strong> (NetworkX) to model financial entities and their relationships. They reveal hidden multi-hop connections that standard RAG and text search completely miss.</div>
+
+<div class="grid3">
+
+<div class="card">
+  <h4>🏦 GRAG-01 — Counterparty Risk Graph</h4>
+  <span class="tag t-graph">Graph RAG</span><span class="tag t-int">Intermediate</span>
+  <p>Models interbank exposure networks. Traverses 3 hops to reveal indirect systemic risk: OurBank → Bank X → Bank Y → Shell Corp.</p>
+  <pre style="font-size:.78rem;padding:10px;"><code>python main.py --analyze "BNP Alpha"
+python main.py --systemic  # Full network map</code></pre>
+  <p style="font-size:.82rem;color:#666;"><strong>Regulation:</strong> CRR III Art.395 / Basel IV</p>
+</div>
+
+<div class="card">
+  <h4>⚖️ GRAG-02 — Regulatory Relationship Graph</h4>
+  <span class="tag t-graph">Graph RAG</span><span class="tag t-beg">Beginner</span>
+  <p>Maps how EU regulations interconnect: DORA → references → GDPR → supersedes → NIS2. Reveals full regulatory impact of any single change.</p>
+  <pre style="font-size:.78rem;padding:10px;"><code>python main.py --impact "EU AI Act"
+python main.py --overlap "DORA" "GDPR"</code></pre>
+  <p style="font-size:.82rem;color:#666;"><strong>Regulation:</strong> DORA · AI Act · GDPR · MiFID</p>
+</div>
+
+<div class="card" style="border-color:var(--purple);">
+  <h4>🕵️ GRAG-03 — AML Ownership Graph ⭐</h4>
+  <span class="tag t-graph">Graph RAG</span><span class="tag t-int">Intermediate</span>
+  <p>Traces corporate ownership chains through 5+ hops to find UBOs. Finds PEP connections and sanctions links hidden in layered structures.</p>
+  <pre style="font-size:.78rem;padding:10px;"><code>python main.py --trace "EuroTech SA"
+python main.py --sanctions-check "Company X"</code></pre>
+  <p style="font-size:.82rem;color:#666;"><strong>Regulation:</strong> AMLD6 / AMLA / FATF</p>
+</div>
+
+<div class="card">
+  <h4>📊 GRAG-04 — Credit Concentration Graph</h4>
+  <span class="tag t-graph">Graph RAG</span><span class="tag t-int">Intermediate</span>
+  <p>Detects CRR III connected obligor groups that must be aggregated as single large exposures. AutoMaker + AutoParts = one group.</p>
+  <pre style="font-size:.78rem;padding:10px;"><code>python main.py --obligor "AutoMaker AG"
+python main.py --sector "Automotive"</code></pre>
+  <p style="font-size:.82rem;color:#666;"><strong>Regulation:</strong> CRR III / IFRS 9</p>
+</div>
+
+<div class="card">
+  <h4>🔧 GRAG-05 — DORA ICT Dependency Graph</h4>
+  <span class="tag t-graph">Graph RAG</span><span class="tag t-int">Intermediate</span>
+  <p>Finds undisclosed ICT sub-contractor chains (DORA Art.30 violation). Detects single points of failure across critical functions.</p>
+  <pre style="font-size:.78rem;padding:10px;"><code>python main.py --concentration
+python main.py --register  # DORA Art.28 register</code></pre>
+  <p style="font-size:.82rem;color:#666;"><strong>Regulation:</strong> DORA Art.28-33</p>
+</div>
+
+<div class="card">
+  <h4>📈 GRAG-06 — Instrument Issuer Graph</h4>
+  <span class="tag t-graph">Graph RAG</span><span class="tag t-int">Intermediate</span>
+  <p>Maps instruments → issuers → markets → rating agencies → holding funds. Complex MiFID II cross-entity queries answered instantly.</p>
+  <pre style="font-size:.78rem;padding:10px;"><code>python main.py --instrument "BNP Paribas 5Y Bond"</code></pre>
+  <p style="font-size:.82rem;color:#666;"><strong>Regulation:</strong> MiFID II / SFDR</p>
+</div>
+
+<div class="card">
+  <h4>🌱 GRAG-07 — ESG Supply Chain Graph</h4>
+  <span class="tag t-graph">Graph RAG</span><span class="tag t-int">Intermediate</span>
+  <p>Traces Scope 3 financed emissions through corporate supply chains. CSRD and SFDR PAI indicator mapping.</p>
+  <pre style="font-size:.78rem;padding:10px;"><code>python main.py --scope3 "AutoMaker AG"
+python main.py --taxonomy "Green Energy SA"</code></pre>
+  <p style="font-size:.82rem;color:#666;"><strong>Regulation:</strong> CSRD / SFDR / EU Taxonomy</p>
+</div>
+
+<div class="card" style="border-color:var(--red);">
+  <h4>🚨 GRAG-08 — Financial Crime Network ⭐</h4>
+  <span class="tag t-graph">Graph RAG</span><span class="tag t-adv">Advanced</span>
+  <p>Detects smurfing, layering, and circular fund flows as structural graph patterns. Powers SAR generation with full evidence chains.</p>
+  <pre style="font-size:.78rem;padding:10px;"><code>python main.py --investigate "Account DE-7890"
+python main.py --pattern layering</code></pre>
+  <p style="font-size:.82rem;color:#666;"><strong>Regulation:</strong> AMLD6 / FATF / AMLA</p>
+</div>
+
+<div class="card">
+  <h4>🏛️ GRAG-09 — Banking Group Structure</h4>
+  <span class="tag t-graph">Graph RAG</span><span class="tag t-int">Intermediate</span>
+  <p>Maps legal entity structures for CRR III prudential consolidation, BRRD resolution planning, and ECB SSM supervision scope.</p>
+  <pre style="font-size:.78rem;padding:10px;"><code>python main.py --consolidation
+python main.py --entity "Bank Subsidiary DE"</code></pre>
+  <p style="font-size:.82rem;color:#666;"><strong>Regulation:</strong> CRD VI / CRR III / BRRD</p>
+</div>
+
+<div class="card">
+  <h4>🏠 GRAG-10 — Loan Collateral Network</h4>
+  <span class="tag t-graph">Graph RAG</span><span class="tag t-int">Intermediate</span>
+  <p>Detects when the same collateral secures multiple loans. Models stress scenarios for IFRS 9 impairment and CRR III CRM eligibility.</p>
+  <pre style="font-size:.78rem;padding:10px;"><code>python main.py --collateral "Industrial Property Frankfurt"
+python main.py --borrower "Müller GmbH"</code></pre>
+  <p style="font-size:.82rem;color:#666;"><strong>Regulation:</strong> EBA LOM / IFRS 9</p>
+</div>
+
+</div>
+
+<!-- ============================================================ -->
+<h2 id="add-docs">📂 Adding Your Own Documents</h2>
+<!-- ============================================================ -->
+
+<p>Add documents to any project's <code>data/sample_docs/</code> folder (Standard/Cached RAG) or <code>data/sample_data/</code> (Graph RAG).</p>
+
+<table>
+  <thead><tr><th>Format</th><th>RAG/CAG</th><th>Graph RAG</th><th>Notes</th></tr></thead>
+  <tbody>
+    <tr><td><code>.pdf</code></td><td>✅</td><td>–</td><td>Annual reports, regulatory PDFs (requires pypdf)</td></tr>
+    <tr><td><code>.txt</code></td><td>✅</td><td>–</td><td>Plain text, exported web content</td></tr>
+    <tr><td><code>.md</code></td><td>✅</td><td>–</td><td>Formatted markdown</td></tr>
+    <tr><td><code>.json</code></td><td>–</td><td>✅</td><td>Knowledge graph entities and relationships</td></tr>
+  </tbody>
+</table>
+
+<div class="warn"><strong>⚠️ Document prep tips:</strong> Remove scanned-only PDFs (run OCR first). Name files descriptively: <code>dora_art18_incident_classification.txt</code>. Keep individual files under 50MB. After adding documents, reindex with <code>--reindex</code> flag.</div>
+
+<!-- ============================================================ -->
+<h2 id="security">🔐 Security &amp; GDPR Compliance</h2>
+<!-- ============================================================ -->
+
+<div class="danger"><strong>⚠️ GDPR Critical:</strong> NEVER load customer names, account numbers, transaction details, or any personal data into cloud LLM systems (OpenAI, Anthropic). This constitutes a data transfer to a third party requiring full GDPR compliance measures including a DPA.</div>
+
+<table>
+  <thead><tr><th>Data Type</th><th>Cloud LLM</th><th>Ollama (Local)</th></tr></thead>
+  <tbody>
+    <tr><td>Public regulations (DORA, GDPR text)</td><td>✅ Safe</td><td>✅ Safe</td></tr>
+    <tr><td>Anonymised internal policies</td><td>✅ Safe</td><td>✅ Safe</td></tr>
+    <tr><td>Customer transaction data</td><td>❌ Never</td><td>✅ Only option</td></tr>
+    <tr><td>Beneficial ownership chains (real customers)</td><td>❌ Never</td><td>✅ Only option</td></tr>
+    <tr><td>Financial crime investigation data</td><td>❌ Never</td><td>✅ Only option</td></tr>
+    <tr><td>Bank proprietary strategy docs</td><td>⚠️ Requires DPA</td><td>✅ Recommended</td></tr>
+  </tbody>
+</table>
+
+<h3>Production Deployment Checklist</h3>
+<ul>
+  <li>☐ Use Ollama for all personal / commercially sensitive data processing</li>
+  <li>☐ Sign Data Processing Agreement with OpenAI/Anthropic if using cloud</li>
+  <li>☐ Implement authentication and access controls for the AI system</li>
+  <li>☐ Maintain query audit logs (DORA Article 9 / GDPR Article 5)</li>
+  <li>☐ Classify under EU AI Act before production deployment</li>
+  <li>☐ Conduct DPIA if processing personal data (GDPR Article 35)</li>
+  <li>☐ Never rely solely on AI output for compliance decisions</li>
+  <li>☐ Test quarterly with known regulatory questions to verify accuracy</li>
+</ul>
+
+<!-- ============================================================ -->
+<h2 id="regs">🇪🇺 EU Regulatory Timeline 2025–2027</h2>
+<!-- ============================================================ -->
+
+<table>
+  <thead><tr><th>Date</th><th>Regulation</th><th>Requirement</th><th>Projects</th></tr></thead>
+  <tbody>
+    <tr><td>Jan 2025</td><td>DORA</td><td>Full compliance required</td><td>RAG-01, GRAG-05, RAG-15</td></tr>
+    <tr><td>Jan 2025</td><td>CRR III</td><td>Basel IV output floor active (72.5%)</td><td>RAG-08, GRAG-04</td></tr>
+    <tr><td>Feb 2025</td><td>EU AI Act</td><td>Prohibited AI practices banned (Art.5)</td><td>RAG-02</td></tr>
+    <tr><td>Aug 2025</td><td>EU AI Act</td><td>GPAI model provider obligations</td><td>RAG-02</td></tr>
+    <tr><td>2025</td><td>CSRD</td><td>Large listed banks report 2024 ESG data</td><td>RAG-06, GRAG-07</td></tr>
+    <tr><td>Oct 2025</td><td>AMLA</td><td>New EU AML Authority operational</td><td>RAG-04, GRAG-03, GRAG-08</td></tr>
+    <tr><td>Aug 2026</td><td>EU AI Act</td><td>High-risk AI system requirements (Annex III)</td><td>RAG-02</td></tr>
+    <tr><td>2026</td><td>PSD3</td><td>Expected implementation</td><td>RAG-09</td></tr>
+    <tr><td>2027</td><td>DORA TLPT</td><td>First threat-led penetration test cycles</td><td>RAG-01, GRAG-05</td></tr>
+  </tbody>
+</table>
+
+</div>
+
+<footer>
+  <p>🏦 EU FinTech AI Projects | 25 Projects · 25 GitHub Actions · Standard RAG · CAG · Graph RAG</p>
+  <p style="margin-top:8px;">Regulations: DORA · EU AI Act · MiFID II · GDPR · AMLD6/AMLA · PSD2/3 · CSRD · SFDR · CRR III · Basel IV · IFRS 9 · SEPA</p>
+  <p style="margin-top:8px;opacity:.6;">MIT License | Updated 2026 | For educational purposes — always consult qualified compliance professionals</p>
+</footer>
+</body>
+</html>

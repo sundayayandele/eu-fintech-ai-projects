@@ -1,0 +1,5 @@
+Customer Support Chatbot
+Regulation: PSD2 / MiFID II / GDPR
+
+Please add actual regulatory documents to this folder.
+Supported formats: .txt .pdf .md

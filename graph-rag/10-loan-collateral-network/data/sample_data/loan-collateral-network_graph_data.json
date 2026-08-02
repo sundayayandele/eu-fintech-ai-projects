@@ -1,0 +1,35 @@
+{
+  "entities": [
+    {
+      "name": "M\u00fcller GmbH Loan",
+      "type": "Loan",
+      "amount_eur_mn": 4.5,
+      "ifrs9_stage": 2
+    },
+    {
+      "name": "Schmidt AG Loan",
+      "type": "Loan",
+      "amount_eur_mn": 2.8,
+      "ifrs9_stage": 1
+    },
+    {
+      "name": "Industrial Property Frankfurt",
+      "type": "Collateral",
+      "value_eur_mn": 6.2,
+      "ltv_pct": 72
+    }
+  ],
+  "relationships": [
+    {
+      "source": "M\u00fcller GmbH Loan",
+      "target": "Industrial Property Frankfurt",
+      "type": "SECURED_BY"
+    },
+    {
+      "source": "Schmidt AG Loan",
+      "target": "Industrial Property Frankfurt",
+      "type": "SECURED_BY",
+      "rank": "Second charge"
+    }
+  ]
+}
